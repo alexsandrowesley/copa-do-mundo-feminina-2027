@@ -8,19 +8,18 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="paginas.css">
 </head>
 <body>
 
 
 <header>
-    <div>
-        <a href="#">Copa Feminina 2027</a>
+    <div class="site-header">
+        <a href="index.html">Copa Feminina 2027</a>
         <nav aria-label="Principal">
             <ul>
-                <li><a href="#" aria-current="page">Início</a></li>
-                <li><a href="#">Seleções</a></li>
-                <li><a href="#">Sedes</a></li>
-                <li><a href="#">Jogos</a></li>
+                <li><a href="index.html" aria-current="page">Início</a></li>
+                <li><a href="selecoes.html">Seleções</a></li>
             </ul>
         </nav>
     </div>
@@ -28,23 +27,18 @@
 <main>
 
     <section id="hero" aria-labelledby="hero-titulo">
-
-    </section>
-    <div>
-        <p>Brasil · primeira edição na América do Sul</p>
-        <h1 id="hero-titulo">Copa do Mundo Feminina 2027</h1>
-        <p>De 24 de junho a 25 de julho de 2027, com 32 seleções em 8 cidades-sede.</p>
         <div>
-            <a href="#" class="btn-primary">Ver jogos do Brasil</a>
-            <a href="#" class="btn-outline">Conhecer as sedes</a>
+            <p>Brasil · primeira edição na América do Sul</p>
+            <h1 id="hero-titulo">Copa do Mundo Feminina 2027</h1>
+            <p>De 24 de junho a 25 de julho de 2027, com 32 seleções em 8 cidades-sede.</p>
+            <div>
+                <a href="selecoes.html" class="btn-primary">Conhecer as seleções</a>
+            </div>
         </div>
-    </div>
-    <figure class="placeholder">
-        <figcaption>Imagem de destaque: [foto de jogadoras ou estádio]</figcaption>
-    </figure>
-
-    <img
-            src="img/abertura-maracana.jpg" alt="jogadoras pausando para foto dentro do campo">
+        <figure class="placeholder">
+            <img src="img/selecao-brasileira-feminina-2023.avif" alt="Seleção brasileira feminina reunida em campo">
+        </figure>
+    </section>
 
 
 <section id="contagem" aria-labelledby="contagem-titulo">
@@ -77,16 +71,18 @@
             Comprar no site da FIFA <span aria-hidden="true">↗</span>
             <span class="sr-only">(abre em nova aba)</span>
         </a>
-    </section>id="explore" aria-labelledby="explore-titulo">
+    </section>
+    </section>
+    <section id="explore" aria-labelledby="explore-titulo">
     <h2 id="explore-titulo">Explore a Copa</h2>
-    <div>
-
-    </div><article>
-    <h3>32 seleções</h3>
-    <p>Quem já garantiu vaga, por confederação.</p>
-    <a href="#">Ver seleções</a>
-</article>
-</section>
+    <div class="card-grid">
+        <article class="info-card">
+            <h3>32 seleções</h3>
+            <p>Quem já garantiu vaga, por confederação.</p>
+            <a href="selecoes.html">Ver seleções</a>
+        </article>
+    </div>
+    </section>
 </main>
 <footer>
     <p>
