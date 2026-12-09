@@ -363,6 +363,32 @@ footer a {
     color: #444;
 }
 
+.city-grid {
+    align-items: stretch;
+}
+
+.city-card {
+    min-height: 0;
+    padding: 0;
+    gap: 0;
+    overflow: hidden;
+}
+
+.city-card > img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    border-bottom: 1px solid #bdbdbd;
+}
+
+.city-card-content {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 20px 24px;
+}
+
 .info-card .card-kicker {
     color: #555;
     font-size: 14px;
