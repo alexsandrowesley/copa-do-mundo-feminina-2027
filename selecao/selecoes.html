@@ -8,7 +8,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../INICIAL/style.css">
-    <link rel="stylesheet" href="selecoes.css">
+    <link rel="stylesheet" href="selecao.css">
 </head>
 <body class="selecoes-page">
 <header>
@@ -36,22 +36,53 @@
     <section class="page-content" aria-labelledby="classificadas-title">
         <h2 id="classificadas-title">As seleções da Copa</h2>
         <p>O torneio terá 32 seleções. O Brasil já está garantido como país-sede; as demais vagas serão preenchidas pelas eliminatórias de cada confederação.</p>
+        <div class="selection-filter">
+            <label for="selection-status">Filtrar seleção:</label>
+            <select id="selection-status">
+                <option value="todas">Todas</option>
+                <option value="classificada">Classificadas</option>
+                <option value="andamento">Em andamento</option>
+            </select>
+        </div>
         <div class="card-grid">
-            <article class="info-card">
+            <article class="info-card" data-status="classificada">
                 <p class="card-kicker">País-sede · classificado</p>
                 <h3>Brasil</h3>
                 <p>A Seleção Brasileira disputará a Copa em casa, com jogos em oito cidades brasileiras.</p>
             </article>
-            <article class="info-card">
+            <article class="info-card" data-status="andamento">
                 <p class="card-kicker">32 vagas</p>
                 <h3>Classificação em andamento</h3>
                 <p>A lista completa de participantes será atualizada conforme as seleções garantirem suas vagas.</p>
             </article>
         </div>
+        <p id="selection-result" class="selection-result" aria-live="polite">Exibindo todas as seleções.</p>
     </section>
 </main>
 <footer>
     <p>Fontes dos dados: <a href="https://www.fifa.com" target="_blank" rel="noopener noreferrer">FIFA</a>, <a href="https://www.cbf.com.br" target="_blank" rel="noopener noreferrer">CBF</a></p>
 </footer>
+<script>
+    const selectionFilter = document.querySelector('#selection-status');
+    const selectionCards = document.querySelectorAll('.card-grid .info-card');
+    const selectionResult = document.querySelector('#selection-result');
+
+    selectionFilter.addEventListener('change', () => {
+        let visibleCount = 0;
+
+        selectionCards.forEach((card) => {
+            const isVisible = selectionFilter.value === 'todas'
+                || card.dataset.status === selectionFilter.value;
+
+            card.hidden = !isVisible;
+            if (isVisible) {
+                visibleCount += 1;
+            }
+        });
+
+        const label = selectionFilter.options[selectionFilter.selectedIndex].text;
+        selectionResult.textContent = `Exibindo ${visibleCount} seleção(ões): ${label}.`;
+    });
+</script>
 </body>
 </html>

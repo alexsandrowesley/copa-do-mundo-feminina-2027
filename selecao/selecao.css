@@ -1,0 +1,26 @@
+.selection-filter {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    max-width: 420px;
+}
+
+.selection-filter label {
+    font-weight: 600;
+}
+
+.selection-filter select {
+    flex: 1;
+    min-height: 44px;
+    padding: 10px 40px 10px 12px;
+    border: 1px solid #bdbdbd;
+    border-radius: 8px;
+    background: #fff;
+    color: #1f1f1f;
+    font: inherit;
+}
+
+.selection-result {
+    color: #555;
+    font-size: 14px;
+}
