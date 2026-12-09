@@ -1,0 +1,170 @@
+/* ==========================================================================
+   Variáveis de Tema - Identidade Visual (Copa do Mundo Feminina)
+   ========================================================================== */
+:root {
+    --cor-primaria: #009c3b;      /* Verde Brasil / Gramado */
+    --cor-secundaria: #ffdf00;    /* Amarelo Ouro */
+    --cor-destaque: #002776;      /* Azul Profundo */
+    --cor-fundo: #f4f7f6;         /* Fundo neutro claro */
+    --cor-card: #ffffff;          /* Branco para cartões */
+    --cor-texto: #1e293b;         /* Cinza escuro para leitura */
+    --cor-texto-suave: #64748b;   /* Cinza médio para subtítulos */
+    --sombra-card: 0 4px 12px rgba(0, 0, 0, 0.08);
+    --borda-raio: 12px;
+}
+
+/* ==========================================================================
+   Reset Básico e Tipografia
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    line-height: 1.6;
+}
+
+/* ==========================================================================
+   Banner / Cabeçalho da Sede
+   ========================================================================== */
+.sede-hero {
+    background: linear-gradient(135deg, var(--cor-destaque) 0%, var(--cor-primaria) 100%);
+    color: #ffffff;
+    padding: 3rem 1.5rem;
+    text-align: center;
+    border-bottom: 5px solid var(--cor-secundaria);
+}
+
+.sede-hero h1 {
+    font-size: 2.2rem;
+    margin-bottom: 0.5rem;
+    letter-spacing: -0.5px;
+}
+
+.sede-hero p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* ==========================================================================
+   Container e Grid Responsivo (Cidades-Sede / Estádios)
+   ========================================================================== */
+.container {
+    max-width: 1200px;
+    margin: 2.5rem auto;
+    padding: 0 1.5rem;
+}
+
+.grid-sedes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+/* ==========================================================================
+   Cartão da Cidade-Sede / Estádio
+   ========================================================================== */
+.card-sede {
+    background-color: var(--cor-card);
+    border-radius: var(--borda-raio);
+    overflow: hidden;
+    box-shadow: var(--sombra-card);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-sede:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.14);
+}
+
+.card-imagem {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    background-color: #cbd5e1;
+}
+
+.card-conteudo {
+    padding: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.badge-cidade {
+    display: inline-block;
+    background-color: var(--cor-secundaria);
+    color: var(--cor-destaque);
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding: 0.25rem 0.65rem;
+    border-radius: 20px;
+    align-self: flex-start;
+    margin-bottom: 0.75rem;
+}
+
+.card-conteudo h2 {
+    font-size: 1.25rem;
+    color: var(--cor-destaque);
+    margin-bottom: 0.4rem;
+}
+
+.card-conteudo p {
+    font-size: 0.95rem;
+    color: var(--cor-texto-suave);
+    margin-bottom: 1.25rem;
+    flex-grow: 1;
+}
+
+/* ==========================================================================
+   Informações Técnicas e Botão
+   ========================================================================== */
+.info-estadio {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--cor-texto);
+    padding-top: 0.75rem;
+    border-top: 1px solid #e2e8f0;
+    margin-bottom: 1rem;
+}
+
+.btn-detalhes {
+    display: block;
+    text-align: center;
+    background-color: var(--cor-primaria);
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 0.65rem 1rem;
+    border-radius: 8px;
+    transition: background-color 0.2s ease;
+}
+
+.btn-detalhes:hover {
+    background-color: #007a2e;
+}
+
+/* ==========================================================================
+   Responsividade Mobile
+   ========================================================================== */
+@media (max-width: 600px) {
+    .sede-hero h1 {
+        font-size: 1.75rem;
+    }
+
+    .container {
+        margin: 1.5rem auto;
+    }
+}
