@@ -1,0 +1,154 @@
+.schedule-page {
+    margin-top: 40px;
+}
+
+.prediction-page {
+    margin-top: 40px;
+    padding: 28px;
+    border: 1px solid #bdbdbd;
+    border-radius: 12px;
+    background: #f8f8f8;
+}
+
+.prediction-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.prediction-form fieldset {
+    min-width: 0;
+    padding: 20px;
+    border: 1px solid #bdbdbd;
+    border-radius: 10px;
+    background: #fff;
+}
+
+.prediction-form legend {
+    padding: 0 8px;
+    font-weight: 700;
+}
+
+.prediction-teams,
+.prediction-scores {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    gap: 16px;
+    align-items: end;
+}
+
+.prediction-teams label,
+.prediction-scores label,
+.prediction-date {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-weight: 600;
+}
+
+.prediction-teams input,
+.prediction-scores input,
+.prediction-date input {
+    width: 100%;
+    min-height: 46px;
+    padding: 10px 12px;
+    border: 1px solid #888;
+    border-radius: 6px;
+    font: inherit;
+}
+
+.prediction-date {
+    max-width: 320px;
+    margin-top: 18px;
+}
+
+.versus {
+    padding-bottom: 10px;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.prediction-submit {
+    align-self: flex-start;
+    border: 0;
+    font: inherit;
+    cursor: pointer;
+}
+
+.prediction-status {
+    min-height: 24px;
+    font-weight: 600;
+}
+
+.prediction-list-title {
+    margin-bottom: 12px;
+    font-size: 20px;
+}
+
+.prediction-empty {
+    color: #555;
+}
+
+.prediction-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 12px;
+    list-style: none;
+}
+
+.prediction-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 16px;
+    border: 1px solid #bdbdbd;
+    border-radius: 8px;
+    background: #fff;
+}
+
+.prediction-item p {
+    font-weight: 700;
+}
+
+.prediction-item time {
+    display: block;
+    margin-top: 4px;
+    color: #555;
+    font-size: 14px;
+}
+
+.prediction-remove {
+    flex: 0 0 auto;
+    padding: 8px 10px;
+    border: 1px solid #555;
+    border-radius: 6px;
+    background: #fff;
+    color: #1f1f1f;
+    font: inherit;
+    cursor: pointer;
+}
+
+.prediction-remove:hover,
+.prediction-remove:focus-visible {
+    background: #f2f2f2;
+}
+
+@media (max-width: 640px) {
+    .prediction-page {
+        padding: 20px 16px;
+    }
+
+    .prediction-form fieldset {
+        padding: 16px 12px;
+    }
+
+    .prediction-teams,
+    .prediction-scores {
+        gap: 8px;
+    }
+
+    .prediction-item {
+        align-items: flex-start;
+    }
+}
