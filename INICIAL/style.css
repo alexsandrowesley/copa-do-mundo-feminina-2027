@@ -389,6 +389,17 @@ footer a {
     padding: 20px 24px;
 }
 
+.city-card-content .photo-credit {
+    margin: 0;
+    color: #555;
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.city-card-content .photo-credit a {
+    color: inherit;
+}
+
 .info-card .card-kicker {
     color: #555;
     font-size: 14px;

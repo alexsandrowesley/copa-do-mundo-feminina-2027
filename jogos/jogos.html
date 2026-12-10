@@ -55,9 +55,55 @@
         </div>
         <p>A tabela completa, com confrontos e horários, será divulgada pela FIFA.</p>
     </section>
+    <section class="page-content prediction-page" aria-labelledby="prediction-title">
+        <h2 id="prediction-title">Seus palpites</h2>
+        <p>A tabela oficial ainda não foi divulgada. Cadastre um confronto e seus palpites de placar; eles ficam salvos neste navegador.</p>
+        <form id="prediction-form" class="prediction-form">
+            <fieldset>
+                <legend>Confronto</legend>
+                <div class="prediction-teams">
+                    <label>
+                        Seleção 1
+                        <input name="homeTeam" type="text" maxlength="40" placeholder="Ex.: Brasil" required>
+                    </label>
+                    <span class="versus" aria-hidden="true">×</span>
+                    <label>
+                        Seleção 2
+                        <input name="awayTeam" type="text" maxlength="40" placeholder="Ex.: Japão" required>
+                    </label>
+                </div>
+                <label class="prediction-date">
+                    Data do jogo (opcional)
+                    <input name="date" type="date">
+                </label>
+            </fieldset>
+            <fieldset>
+                <legend>Seu palpite de gols</legend>
+                <div class="prediction-scores">
+                    <label>
+                        Gols da seleção 1
+                        <input name="homeScore" type="number" min="0" max="99" step="1" inputmode="numeric" required>
+                    </label>
+                    <span class="versus" aria-hidden="true">—</span>
+                    <label>
+                        Gols da seleção 2
+                        <input name="awayScore" type="number" min="0" max="99" step="1" inputmode="numeric" required>
+                    </label>
+                </div>
+            </fieldset>
+            <button class="btn-primary prediction-submit" type="submit">Salvar palpite</button>
+        </form>
+        <p id="prediction-status" class="prediction-status" aria-live="polite"></p>
+        <div>
+            <h3 class="prediction-list-title">Palpites salvos</h3>
+            <p id="prediction-empty" class="prediction-empty">Você ainda não salvou nenhum palpite.</p>
+            <ul id="prediction-list" class="prediction-list" aria-label="Lista de palpites salvos"></ul>
+        </div>
+    </section>
 </main>
 <footer>
     <p>Fontes dos dados: <a href="https://www.fifa.com" target="_blank" rel="noopener noreferrer">FIFA</a>, <a href="https://www.cbf.com.br" target="_blank" rel="noopener noreferrer">CBF</a></p>
 </footer>
+<script src="jogos.js"></script>
 </body>
 </html>
